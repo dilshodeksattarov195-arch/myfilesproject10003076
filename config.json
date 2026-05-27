@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "filtervpdate",
+        "uuid": 19563360,
+        "checksum": "jcow6l"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
